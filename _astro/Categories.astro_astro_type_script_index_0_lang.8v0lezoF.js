@@ -1,0 +1,1 @@
+import"./rail.BlcL_BwQ.js";import{t as e}from"./card-row.BEiI7-Xd.js";e(document.querySelector(`.categories`),{title:`.categories-title`,lead:`.categories-lead`,link:`.categories-catalog`,rail:`[data-rail]`,card:`.categories-card`,frame:`.categories-photo`,words:`.categories-name, .categories-brands`,progress:`.categories-progress`,arrows:`.categories-arrows`,drifting:!0});
