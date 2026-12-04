@@ -1,0 +1,1 @@
+import{t as e}from"./screen-intro.DxQcQAEb.js";var t=document.querySelector(`.catalog-intro`);t&&e({screen:t,image:t.querySelector(`.catalog-intro-photo`),title:t.querySelector(`.catalog-intro-title`),lines:[t.querySelector(`.catalog-crumbs`),t.querySelector(`.catalog-intro-phrase`),t.querySelector(`.catalog-intro-figures`)]});
