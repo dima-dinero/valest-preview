@@ -1,0 +1,1 @@
+var e=e=>`${Number(e).toLocaleString(`ru-RU`).replace(/\s/g,`\xA0`)} ₽`;export{e as t};
