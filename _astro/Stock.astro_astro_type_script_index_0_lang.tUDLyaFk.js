@@ -1,0 +1,1 @@
+import"./rail.CYRRRkeL.js";import{t as e}from"./card-row.ds-2KEkH.js";e(document.querySelector(`.stock`),{title:`.stock-title`,lead:`.stock-lead`,link:`.stock-all`,rail:`[data-rail]`,card:`.stock-card`,frame:`.stock-photo`,words:`.stock-brand, .stock-name, .stock-meta, .stock-price`,progress:`.stock-progress`,arrows:`.stock-arrows`,rest:.85});
